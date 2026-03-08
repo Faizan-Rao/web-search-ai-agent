@@ -1,0 +1,22 @@
+{
+  "name": "web-search-agent",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node --env-file=./.env src/main.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@langchain/core": "^1.1.31",
+    "@langchain/langgraph": "^1.2.1",
+    "@langchain/ollama": "^1.2.6",
+    "dotenv": "^17.3.1",
+    "langchain": "^1.2.30",
+    "ollama": "^0.6.3",
+    "zod": "^4.3.6"
+  }
+}
